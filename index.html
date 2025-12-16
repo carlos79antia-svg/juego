@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxian Retro - Control de Luz</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Press Start 2P for retro feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="game-container">
+        <h1>GALAXIAN RETRO</h1>
+
+        <div id="loading-message">🔴 Cargando Modelo... Por favor espera.</div>
+        <div id="status-bar">
+            <span>Estado: <span id="model-status">Esperando...</span></span>
+            <span>Acción: <span id="current-action">NEUTRAL</span></span>
+        </div>
+
+        <div id="main-layout">
+            <div id="game-area">
+                <canvas id="gameCanvas" width="600" height="800"></canvas>
+                <div id="controls-info">
+                    <p>💡 CONTRÓLALO CON LA LUZ</p>
+                    <p>LUZ ENCENDIDA → DERECHA | LUZ APAGADA → IZQUIERDA</p>
+                </div>
+            </div>
+
+            <div id="side-panel">
+                <p>CÁMARA</p>
+                <div id="webcam-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden video element for Teachable Machine -->
+    <video id="webcam" autoplay playsinline width="224" height="224" style="display: none;"></video>
+
+    <!-- TensorFlow.js and Teachable Machine Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script
+        src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
